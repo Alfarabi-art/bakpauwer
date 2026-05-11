@@ -307,7 +307,7 @@ st.markdown('<div class="main">', unsafe_allow_html=True)
 
 st.markdown("""
 <div class="title">
-🥟 Bakpao Ceu Mumun
+🥟 Bakpauwer
 </div>
 """, unsafe_allow_html=True)
 
